@@ -1,0 +1,18 @@
+current directory: /home/runner/work/quester/quester/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.0/ext/cgi/escape
+/opt/hostedtoolcache/Ruby/3.2.11/x64/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/runner/work/quester/quester/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.0/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20261130-2869-74e6p sitelibdir\=./.gem.20261130-2869-74e6p clean
+
+current directory: /home/runner/work/quester/quester/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.0/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20261130-2869-74e6p sitelibdir\=./.gem.20261130-2869-74e6p
+compiling escape.c
+linking shared-object cgi/escape.so
+
+current directory: /home/runner/work/quester/quester/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.0/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20261130-2869-74e6p sitelibdir\=./.gem.20261130-2869-74e6p install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20261130-2869-74e6p/cgi
+
+current directory: /home/runner/work/quester/quester/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.0/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20261130-2869-74e6p sitelibdir\=./.gem.20261130-2869-74e6p clean
